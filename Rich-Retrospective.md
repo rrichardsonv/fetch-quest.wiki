@@ -19,7 +19,7 @@ As we learned more about the tech stack we were working with, the roles of the t
 
 A typical day consisted of a morning stand-up at 9am of reviewing pull requests and delegating features. Then I'd spend the rest of the morning coding solo (primarily on the Mobile Client). We'd do a stand up at lunch to check in and after lunch I would pair with Dereck to check in on the mobile client as a whole and have him review my feature. 
 
-In the afternoon I would work on the Api either next to Bob or pairing with him. My afternoons were heavy on interruptions and I'd often spend more time helping my team debug their code than coding myself.
+In the afternoon I would work on the Api either next to Bob or pairing with him. My afternoons were heavy on interruptions and I'd often spend more time debuging code than coding myself.
 
 We'd do an end of day stand-up and break for dinner and then work together as a team one feature at a time in the mobile client in the evening. We'd cycle through pairing with one another, discussing, debugging and taking breaks to avoid burn-out.
 
